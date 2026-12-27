@@ -154,3 +154,7 @@ On the other hand, formatHeader() and formatRow() are abstract because different
 - **Abstract class (ReportExporter):** Provides the shared implementation of the export process. It handles the title, date, header, rows and footer while leaving format-specific methods to its subclasses.
 
 - **Trait (Timestampable):** Provides reusable timestamp functionality through the stamp() method. It allows the report exporter to include the generation date without having to rewrite the same method.
+
+  ###     THE USE OF AI
+The instruction from the word description was given to an AI chatbot to seek clearer and deeper understand. The Chatbot was told not to directly give the answers of the question to me but to guide my decision making towards achieving what the questions demanded, the chat bot took the role of a senior developer and I a junior and if I didn't understand the way to solve the question I was open to ask for a more simpler explanation to the concept being tested in the question. A higher percentage of the work was done by me, and small percentage was only assisted by the AI chat bot.            
+  
